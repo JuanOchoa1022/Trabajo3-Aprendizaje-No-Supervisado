@@ -41,5 +41,5 @@ Este repositorio contiene el desarrollo completo del TP3 usando un enfoque de ap
 
 ## Créditos
 - Datos: `statsmodels.datasets.macrodata`.
-- Autor: Estudiante de EC0336-DS2-202502.
+
 
